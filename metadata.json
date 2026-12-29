@@ -1,0 +1,6 @@
+{
+  "name": "TaskPilot",
+  "description": "An AI automation tool that turns messy goals into step-by-step checklists with time estimates, a 2-minute first move, and a smart tip to finish faster.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
